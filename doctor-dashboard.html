@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Doctor Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0d0f1a;
+color:#f1f5f9;
+}
+
+/* HEADER */
+
+.header{
+background:linear-gradient(135deg,#8b5cf6,#ec4899);
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+box-shadow:0 5px 25px rgba(139,92,246,0.3);
+}
+
+.header h1{
+
+font-size:32px;
+
+}
+
+/* DASHBOARD */
+
+.dashboard{
+
+padding:60px 8%;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+}
+
+/* CARD */
+
+.card{
+background:#181c35;
+padding:35px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,0.05);
+transition:0.3s;
+cursor:pointer;
+text-align:center;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#8b5cf6;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* ICON */
+
+.card-icon{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+/* TITLE */
+
+.card h2{
+color:#fff;
+margin-bottom:15px;
+}
+
+/* TEXT */
+
+.card p{
+color:#94a3b8;
+line-height:1.6;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<div class="header">
+
+<h1>
+🩺 Doctor Dashboard
+</h1>
+
+<h3>
+Welcome Doctor
+</h3>
+
+</div>
+
+<!-- DASHBOARD -->
+
+<div class="dashboard">
+
+<!-- APPOINTMENTS -->
+
+<div class="card">
+
+<div class="card-icon">📅</div>
+
+<h2>Appointments</h2>
+
+<p>
+View and manage patient appointments.
+</p>
+
+</div>
+
+<!-- PATIENTS -->
+
+<div class="card">
+
+<div class="card-icon">👨‍⚕️</div>
+
+<h2>Patients</h2>
+
+<p>
+Access patient details and medical records.
+</p>
+
+</div>
+
+<!-- SCHEDULE -->
+
+<div class="card">
+
+<div class="card-icon">⏰</div>
+
+<h2>Schedule</h2>
+
+<p>
+Manage availability and consultation timings.
+</p>
+
+</div>
+
+<!-- REPORTS -->
+
+<div class="card">
+
+<div class="card-icon">📊</div>
+
+<h2>Reports</h2>
+
+<p>
+View analytics and healthcare reports.
+</p>
+
+</div>
+
+<!-- CHATBOT -->
+
+<div class="card">
+
+<div class="card-icon">🤖</div>
+
+<h2>AI Chatbot</h2>
+
+<p>
+Access healthcare AI assistant support.
+</p>
+
+</div>
+
+<!-- SETTINGS -->
+
+<div class="card">
+
+<div class="card-icon">⚙️</div>
+
+<h2>Settings</h2>
+
+<p>
+Manage profile and account settings.
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>

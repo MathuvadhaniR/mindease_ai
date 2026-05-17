@@ -1,0 +1,5 @@
+/* Reset or empty if using global.css */
+body {
+  margin: 0;
+  padding: 0;
+}

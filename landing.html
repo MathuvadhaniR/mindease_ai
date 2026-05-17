@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareGate+</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background:#0f172a;
+            color:#f1f5f9;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 60px;
+            background:rgba(15,23,42,0.8);
+            backdrop-filter:blur(20px);
+            color:white;
+            border-bottom:1px solid rgba(255,255,255,0.08);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-box {
+            width: 40px;
+            height: 40px;
+            background:linear-gradient(135deg,#6366f1,#06b6d4);
+            border-radius:10px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:22px;
+            box-shadow:0 0 15px rgba(99,102,241,0.3);
+        }
+
+        .navbar a {
+            color: white;
+            margin-left: 30px;
+            text-decoration: none;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 60px;
+            background:radial-gradient(circle at 0% 0%,rgba(99,102,241,0.1) 0%,transparent 50%);
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin: 0;
+            color: #fff;
+        }
+
+        .hero-text span {
+            color: #8b5cf6;
+        }
+
+        .hero-text p {
+            margin: 20px 0;
+            color: #94a3b8;
+        }
+
+        .hero button {
+            padding: 14px 28px;
+            border: none;
+            border-radius: 30px;
+            background:linear-gradient(45deg,#6366f1,#06b6d4);
+            color:white;
+            cursor:pointer;
+            box-shadow:0 4px 15px rgba(99,102,241,0.4);
+        }
+
+        /* FEATURES */
+        .features {
+            text-align: center;
+            padding: 60px 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background:#1e293b;
+            padding:30px;
+            border-radius:15px;
+            border:1px solid rgba(255,255,255,0.05);
+        }
+
+        .icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: auto;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .lock{background:#6366f1;}
+        .parent{background:#4f46e5;}
+        .doc{background:#06b6d4;}
+        .hospital{background:#22d3ee;}
+
+        /* CONTACT */
+        .contact-bar {
+            margin: 40px auto;
+            width: 80%;
+            background:rgba(99,102,241,0.1);
+            padding:15px;
+            border-radius:12px;
+            display:flex;
+            justify-content:space-between;
+            border:1px solid rgba(99,102,241,0.2);
+            color:#fff;
+        }
+
+        /* CTA */
+        .cta {
+            text-align: center;
+            padding: 60px;
+            background: linear-gradient(135deg, #8b5cf6, #ec4899);
+            color: white;
+        }
+
+        .cta button {
+            margin-top: 20px;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 25px;
+            background:#fff;
+            color:#6366f1;
+            cursor:pointer;
+            font-weight:600;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:900px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">
+            <div class="logo-box">+</div>
+            <h2>CareGate+</h2>
+        </div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Contact</a>
+            <a href="index.html">Login</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+
+        <div class="hero-text">
+            <h1>Smart <span>Healthcare Access</span></h1>
+            <p>Secure patient verification with multi-layer authentication</p>
+            <button>Get Started</button>
+        </div>
+
+        <!-- SVG IMAGE -->
+        <div>
+
+            <svg width="420" height="320" viewBox="0 0 420 320">
+
+                <circle cx="350" cy="120" r="80" fill="#E0F2F1" />
+                <circle cx="300" cy="200" r="60" fill="#E8F8F7" />
+
+                <rect x="300" y="140" width="80" height="120" rx="10" fill="#B2DFDB" />
+                <rect x="330" y="165" width="20" height="20" fill="white" />
+                <rect x="330" y="190" width="20" height="20" fill="white" />
+                <rect x="330" y="215" width="20" height="20" fill="white" />
+
+                <rect x="140" y="60" width="140" height="180" rx="15" fill="white" stroke="#B0BEC5" stroke-width="3" />
+                <rect x="170" y="40" width="80" height="30" rx="8" fill="#90A4AE" />
+
+                <circle cx="210" cy="100" r="18" fill="#80CBC4" />
+                <rect x="180" y="120" width="60" height="25" rx="12" fill="#B2DFDB" />
+
+                <rect x="170" y="160" width="100" height="8" rx="4" fill="#CFD8DC" />
+                <rect x="170" y="180" width="80" height="8" rx="4" fill="#CFD8DC" />
+
+                <polyline points="170,210 185,210 195,195 210,225 225,200 240,210 260,210" stroke="#26A69A"
+                    stroke-width="3" fill="none" />
+
+                <path d="M240 140 L290 160 L290 210 Q265 240 240 260 Q215 240 190 210 L190 160 Z" fill="#26A69A" />
+
+                <rect x="235" y="180" width="10" height="40" fill="white" />
+                <rect x="220" y="195" width="40" height="10" fill="white" />
+
+            </svg>
+
+        </div>
+
+    </div>
+
+    <!-- FEATURES -->
+    <div class="features">
+        <h2>Core Features</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <div class="icon lock">🔒</div>
+                <h3>OTP Authentication</h3>
+                <p>Secure One-Time Password verification</p>
+            </div>
+
+            <div class="card">
+                <div class="icon parent">👨‍👩‍👧</div>
+                <h3>Parent Control</h3>
+                <p>Parents manage access</p>
+            </div>
+
+            <div class="card">
+                <div class="icon doc">🩺</div>
+                <h3>Doctor Approval</h3>
+                <p>Doctor verification system</p>
+            </div>
+
+            <div class="card">
+                <div class="icon hospital">🏥</div>
+                <h3>Hospital Integration</h3>
+                <p>Connected healthcare system</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="contact-bar">
+        <span>📩 Contact Us (Click to Open)</span>
+        <span>⬇</span>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">
+        <h2>Start Your Secure Healthcare Journey</h2>
+        <button onclick="location.href='index.html'">Login Now</button>
+    </div>
+
+</body>
+
+</html>

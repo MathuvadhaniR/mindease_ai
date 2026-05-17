@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login Portal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(135deg,#e0f7fa,#ffffff);
+
+}
+
+/* CONTAINER */
+
+.login-container{
+
+width:90%;
+max-width:1000px;
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+}
+
+/* CARD */
+
+.login-card{
+
+background:white;
+
+padding:40px 30px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+transition:0.3s;
+
+cursor:pointer;
+
+}
+
+.login-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+/* ICON */
+
+.login-icon{
+
+font-size:65px;
+
+margin-bottom:20px;
+
+}
+
+/* TITLE */
+
+.login-card h2{
+
+color:#00695c;
+
+margin-bottom:15px;
+
+}
+
+/* TEXT */
+
+.login-card p{
+
+color:#666;
+
+margin-bottom:25px;
+
+line-height:1.6;
+
+}
+
+/* BUTTON */
+
+.login-card button{
+
+padding:14px 30px;
+
+border:none;
+
+border-radius:50px;
+
+background:linear-gradient(90deg,#009688,#00bcd4);
+
+color:white;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<!-- USER LOGIN -->
+
+<div class="login-card"
+onclick="window.location.href='user-login.html'">
+
+<div class="login-icon">👤</div>
+
+<h2>User Login</h2>
+
+<p>
+Patients can access appointments,
+medical history and chatbot support.
+</p>
+
+<button>
+Open
+</button>
+
+</div>
+
+<!-- DOCTOR LOGIN -->
+
+<div class="login-card"
+onclick="window.location.href='doctor-login.html'">
+
+<div class="login-icon">🩺</div>
+
+<h2>Doctor Login</h2>
+
+<p>
+Doctors can manage patients,
+appointments and schedules.
+</p>
+
+<button>
+Open
+</button>
+
+</div>
+
+<!-- ADMIN LOGIN -->
+
+<div class="login-card"
+onclick="window.location.href='admin-login.html'">
+
+<div class="login-icon">⚙️</div>
+
+<h2>Admin Login</h2>
+
+<p>
+Admins can manage hospitals,
+analytics and complete system controls.
+</p>
+
+<button>
+Open
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
