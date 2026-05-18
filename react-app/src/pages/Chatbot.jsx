@@ -263,7 +263,7 @@ export default function Chatbot() {
   const [currentMood, setCurrentMood] = useState(null);
   const [sessionId, setSessionId] = useState(generateId());
   const [sessions, setSessions] = useState([]);
-  
+
   const bottomRef = useRef(null);
   const textareaRef = useRef(null);
 
@@ -334,7 +334,7 @@ export default function Chatbot() {
 
     try {
       const isNewSession = !sessions.some(s => s.session_id === sessionId);
-      
+
       const res = await fetch(`${API_BASE}/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -382,7 +382,7 @@ export default function Chatbot() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ session_id: sessionId }),
       });
-    } catch (_) {}
+    } catch (_) { }
     setSessionId(generateId());
     setMessages([]);
     setMoodHistory([]);
@@ -403,12 +403,12 @@ export default function Chatbot() {
       const res = await fetch(`${API_BASE}/sessions/${sid}`);
       if (!res.ok) throw new Error('Failed to load session');
       const data = await res.json();
-      
+
       setMessages(data.history.map(m => ({
         ...m,
         time: new Date(m.time)
       })));
-      
+
       setMoodHistory(data.mood_history.map(m => ({
         ...m,
         timestamp: new Date(m.timestamp)

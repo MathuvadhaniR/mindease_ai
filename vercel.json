@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "react-app/package.json",
+      "use": "@vercel/vite"
+    },
+    {
+      "src": "AI project/backend/app.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/AI project/backend/app.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/react-app/$1"
+    }
+  ]
+}
